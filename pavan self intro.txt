@@ -1,0 +1,7 @@
+Good [morning/afternoon], and thank you for the opportunity.
+
+My name is Nayudu Pavan Raghava Kumar, and I’ve recently completed my Bachelor of Technology in Information Technology from QIS College of Engineering and Technologywhich is located in ongole , prakasam district  Andhra pradesh, i passed my b-tech with a CGPA of 8.5, .
+I come from a nuclear family. My father is a farmer, and my mother is a homemaker. I have one elder brother who is currently pursuing his B.Tech. We are a close-knit family that values hard work, honesty, and education.
+During my academic journey, I built a strong foundation in Python, Java, and SQL, and gained practical experience through various projects. One of my key projects was an AI-based Talent Assessment System that automates recruitment using Streamlit, SQLite, and the Google Gemini API—an end-to-end platform that analyzes resumes, generates interview questions, and provides automated feedback.
+In my free time, I enjoy exploring new technologies and also I like listening to music and watching tech-related content, which helps me stay updated and relaxed.
+My short term goal is to become a software Engineer my long term goal is a to start a startup company with my own money 
